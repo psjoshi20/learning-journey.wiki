@@ -10,4 +10,6 @@ One of the most important aspects of React is the fact that you can create compo
 
 # There are few ways to setup React-
 # Static HTML File
-#Create React App
+# Create React App
+#  React Developer Tools
+#  JSX: JavaScript + XML
