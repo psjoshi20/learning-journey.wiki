@@ -14,7 +14,20 @@ One of the most important aspects of React is the fact that you can create compo
 #  React Developer Tools
 #  JSX: JavaScript + XML
 
+React: Use React to Render Nested Components
+The last challenge showed a simple way to compose two components, but there are many different ways you can compose components with React.
 
+Component composition is one of React's powerful features. When you work with React, it is important to start thinking about your user interface in terms of components like the App example in the last challenge. You break down your UI into its basic building blocks, and those pieces become the components. This helps to separate the code responsible for the UI from the code responsible for handling your application logic. It can greatly simplify the development and maintenance of complex projects.
+
+There are two functional components defined in the code editor, called TypesOfFruit and Fruits. Take the TypesOfFruit component and compose it, or nest it, within the Fruits component. Then take the Fruits component and nest it within the TypesOfFood component. The result should be a child component, nested within a parent component, which is nested within a parent component of its own!
+
+The TypesOfFood component should return a single div element.
+
+The TypesOfFood component should return the Fruits component.
+
+The Fruits component should return the TypesOfFruit component.
+
+The TypesOfFruit component should return the h2 and ul elements.
 
 React: Create a Component with Composition
 Now we will look at how we can compose multiple React components together. Imagine you are building an App and have created three components, a Navbar, Dashboard, and Footer.
