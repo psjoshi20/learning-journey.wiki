@@ -45,6 +45,35 @@ The first List component representing the tasks for today should have 2 or more 
 Passed
 The second List component representing the tasks for tomorrow should have 3 or more items.
 
+
+const List = props => {
+  return <p></p>;
+};
+
+class ToDo extends React.Component {
+  constructor(props) {
+    super(props);
+  }
+  render() {
+    return (
+      <div>
+        <h1>To Do Lists</h1>
+        <h2>Today</h2>
+        <List tasks={["Walk", "Cook", "Bake"]} />
+        <h2>Tomorrow</h2>
+        <List tasks={["Study", "Code", "Eat"]} />
+      </div>
+    );
+  }
+}
+Then, the props must be handled inside the “List” component:
+
+const List = props => {
+  return <p>{props.tasks.join(", ")}</p>;
+};
+
+// ... same as above
+
 Passed
 The List component should render the value from the tasks prop in the p tag.
 class Calendar extends React.Component {
